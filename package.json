@@ -1,6 +1,6 @@
 {
   "name": "next-dbadmin",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "type": "module",
   "private": true,
   "scripts": {
@@ -9,21 +9,21 @@
   },
   "dependencies": {
     "@heroicons/react": "2.2.0",
-    "@neondatabase/serverless": "1.1.0",
-    "next": "16.3.6",
+    "@neondatabase/serverless": "1.2.2",
+    "next": "16.5.0",
     "nextjs-shared": "github:richardstuart007/nextjs-shared",
-    "pg": "8.23.0",
-    "postcss": "8.5.28",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "pg": "8.23.1",
+    "postcss": "8.5.34",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.3.3",
+    "@tailwindcss/postcss": "4.3.5",
     "@types/node": "26.6.3",
     "@types/pg": "8.23.1",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
   }
 }
